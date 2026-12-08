@@ -12,7 +12,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=priyanshu2282-cyber&label=Profile%20Views&color=0e75b6&style=flat-square)
 [![Email](https://img.shields.io/badge/Email-priyanshu2282%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:priyanshu2282@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-singh-179538278/))
 
 </div>
 
