@@ -1,8 +1,8 @@
-<!-- Replace YOUR_USERNAME with your GitHub username. Save this as README.md in a repo named exactly YOUR_USERNAME/YOUR_USERNAME -->
+<!-- Replace priyanshu2282-cyber with your GitHub username. Save this as README.md in a repo named exactly priyanshu2282-cyber/priyanshu2282-cyber -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Singh&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Backend%20Engineer%20%7C%20AI%20%26%20Search%20Builder&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyanshu%20Singh&fontSize=52&fontColor=ffffff" width="100%" alt="Priyanshu Singh" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+APIs+that+scale+%F0%9F%9A%80;FastAPI+%2B+PostgreSQL+%2B+pgvector;Semantic+search+%26+RAG+enthusiast;Smart+India+Hackathon+2025+Grand+Finalist+%F0%9F%8F%86" alt="Typing SVG" />
@@ -10,7 +10,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=priyanshu2282-cyber&label=Profile%20Views&color=0e75b6&style=flat-square)
 [![Email](https://img.shields.io/badge/Email-priyanshu2282%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:priyanshu2282@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
 
@@ -71,7 +71,7 @@
 
 ## 🚀 Featured Projects
 
-### 🎯 [StriveLens — AI Career Assistant](https://github.com/YOUR_USERNAME/REPO_NAME)
+### 🎯 [StriveLens — AI Career Assistant](https://github.com/priyanshu2282-cyber/REPO_NAME)
 > Upload a resume, get explainable job matches.
 
 - Extracts skills from PDF resumes and recommends openings from selected company career boards
@@ -80,19 +80,19 @@
 - Groq-powered assistant with tool calling and follow-up memory
 - **Stack:** `React` `FastAPI` `PostgreSQL` `pgvector` `Groq` `Supabase` `Render`
 
-### 🛕 [DevdhamPath — AI-Driven Temple Crowd Management](https://github.com/YOUR_USERNAME/REPO_NAME)
+### 🛕 [DevdhamPath — AI-Driven Temple Crowd Management](https://github.com/priyanshu2282-cyber/REPO_NAME)
 > Smart India Hackathon 2025 · Government of Gujarat problem statement · 🏆 Grand Finalist
 
 - Designed relational models linking temples, visitors and bookings
 - Contributed to Flask API development and booking logic
 - **Stack:** `Flask` `SQLAlchemy`
 
-### 🏥 [Hospital Management System](https://github.com/YOUR_USERNAME/REPO_NAME)
+### 🏥 [Hospital Management System](https://github.com/priyanshu2282-cyber/REPO_NAME)
 - Role-based access control for doctors, patients and admins, with appointment scheduling over REST APIs
 - Background jobs with **Celery + Redis** so the API stays responsive
 - **Stack:** `Flask` `Vue.js` `SQLAlchemy` `Celery` `Redis`
 
-### 🅿️ [Vehicle Parking Management System](https://github.com/YOUR_USERNAME/REPO_NAME)
+### 🅿️ [Vehicle Parking Management System](https://github.com/priyanshu2282-cyber/REPO_NAME)
 - Real-time slot allocation and availability tracking with persisted occupancy changes
 - **Stack:** `Flask` `Bootstrap` `SQLAlchemy` `SQLite`
 
@@ -110,10 +110,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=priyanshu2282-cyber&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu2282-cyber&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=priyanshu2282-cyber&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -128,6 +128,6 @@ I'm open to **backend / AI-engineering internships** and hackathon collaboration
 [![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshu2282@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
