@@ -71,7 +71,7 @@
 
 ## 🚀 Featured Projects
 
-### 🎯 [StriveLens — AI Career Assistant](https://github.com/priyanshu2282-cyber/REPO_NAME)
+### 🎯 [StriveLens — AI Career Assistant](https://github.com/priyanshu2282-cyber/careerlens)
 > Upload a resume, get explainable job matches.
 
 - Extracts skills from PDF resumes and recommends openings from selected company career boards
@@ -126,7 +126,7 @@ I'm open to **backend / AI-engineering internships** and hackathon collaboration
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshu2282@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-singh-179538278/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
 
